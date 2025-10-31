@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.cv-container {
+  display: flex;
+  width: 850px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+/* LEFT SECTION */
+.left-section {
+  width: 32%;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 15px;
+}
+
+.profile-pic img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  margin-bottom: 20px;
+}
+
+.sidebar-content {
+  width: 100%;
+}
+
+.sidebar-block {
+  margin-bottom: 20px;
+}
+
+.sidebar-block h3 {
+  text-transform: lowercase;
+  font-size: 16px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.sidebar-block h3:hover {
+  color: #00bfff;
+}
+
+.block-content {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.5s ease;
+  font-size: 13px;
+  padding-left: 5px;
+}
+
+.sidebar-block:hover .block-content {
+  max-height: 300px;
+  opacity: 1;
+}
+
+.block-content ul {
+  list-style: disc inside;
+}
+
+/* STATIC SECTIONS (always visible, no hover) */
+.static .block-content {
+  max-height: none;
+  opacity: 1;
+}
+
+.static h3 {
+  cursor: default;
+  color: #fff;
+}
+
+/* RIGHT SECTION */
+.right-section {
+  width: 68%;
+  padding: 40px 30px;
+}
+
+.header h1 {
+  font-size: 28px;
+  color: #222;
+}
+
+.header p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #eee;
+  transition: color 0.3s ease;
+}
+
+.section-title:hover {
+  color: #007bff;
+}
+
+.section-content {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.6s ease;
+  padding-left: 10px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.section:hover .section-content {
+  max-height: 500px;
+  opacity: 1;
+  margin-top: 10px;
+}
+
+.section-content ul {
+  list-style: disc inside;
+}
